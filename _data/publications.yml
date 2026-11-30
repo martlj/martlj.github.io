@@ -1,11 +1,11 @@
-last_updated: '2026-11-23'
+last_updated: '2026-11-30'
 items:
 - title: Democratising deep learning for microscopy with ZeroCostDL4Mic
   authors: Lucas von Chamier, Romain F. Laine, Johanna Jukkala, Christoph K. Spahn,
     Daniel Krentzel, Elias Nehme, Martina Lerche, Sara Hernández-Pérez, Pieta K. Mattila,
-    Eleni Karinou, Séamus Holden, A. Solak, Alexander Krull, T. Buchholz, Martin L.
-    Jones, L. Royer, Christophe Leterrier, Y. Shechtman, Florian Jug, M. Heilemann,
-    Guillaume Jacquemet, Ricardo Henriques
+    Eleni Karinou, S. Holden, A. Solak, Alexander Krull, T. Buchholz, Martin L. Jones,
+    L. Royer, Christophe Leterrier, Y. Shechtman, Florian Jug, M. Heilemann, Guillaume
+    Jacquemet, Ricardo Henriques
   year: 2021
   citations: 492
   link: https://doi.org/10.1038/s41467-021-22518-0
@@ -22,7 +22,7 @@ items:
     Rosa, Felicia M. Lopes, Aida P. Lima, Anan Ragab, Russell T Collins, Li-Kun Phng,
     P. Coveney, H. Gerhardt
   year: 2015
-  citations: 286
+  citations: 287
   link: https://doi.org/10.1371/journal.pbio.1002125
 - title: Non-canonical Wnt signalling modulates the endothelial shear stress flow
     sensor in vascular remodelling
